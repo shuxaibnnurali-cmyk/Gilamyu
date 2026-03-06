@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="uz" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <title id="page-title">GILAMYU — Professional Gilam Yuvish | Toshkent</title>
+  <meta name="description" content="GILAMYU — Toshkentda professional gilam yuvish. Zamonaviy uskunalar, bepul olib ketish. +998 90 000-00-00"/>
+  <meta name="keywords" content="gilam yuvish, gilam tozalash, чистка ковров, стирка ковров, ковры Ташкент, gilamyu"/>
+  <meta name="theme-color" content="#00AEEF"/>
+  <link rel="canonical" href="https://gilamyu.uz/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://gilamyu.uz/"/>
+  <meta property="og:title" content="GILAMYU — Professional Gilam Yuvish Toshkent"/>
+  <meta property="og:image" content="https://gilamyu.uz/logo.png"/>
+  <meta property="og:locale" content="uz_UZ"/>
+  <meta property="og:locale:alternate" content="ru_RU"/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"GILAMYU","image":"https://gilamyu.uz/logo.png","@id":"https://gilamyu.uz","url":"https://gilamyu.uz","telephone":"+998900000000","address":{"@type":"PostalAddress","streetAddress":"Chilonzor tumani","addressLocality":"Toshkent","addressRegion":"Toshkent","postalCode":"100000","addressCountry":"UZ"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"22:00"},"priceRange":"$$"}</script>
+  <link rel="stylesheet" href="./style.css">
+ 
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-r"></div>
+<canvas id="bc"></canvas>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobNav">
+  <a href="#services" onclick="cMob()"><span data-uz="Xizmatlar" data-ru="Услуги">Xizmatlar</span></a>
+  <a href="#how" onclick="cMob()"><span data-uz="Jarayon" data-ru="Процесс">Jarayon</span></a>
+  <a href="#why" onclick="cMob()"><span data-uz="Afzalliklar" data-ru="Преимущества">Afzalliklar</span></a>
+  <a href="#pricing" onclick="cMob()"><span data-uz="Narxlar" data-ru="Цены">Narxlar</span></a>
+  <a href="#testi" onclick="cMob()"><span data-uz="Mijozlar" data-ru="Отзывы">Mijozlar</span></a>
+  <a href="#contact" onclick="cMob()"><span data-uz="Aloqa" data-ru="Контакты">Aloqa</span></a>
+</div>
+
+
+<!-- NAVBAR -->
+ 
+<nav id="nav">
+  <div class="nav-logo"><img src="/33.png" alt="GILAMYU" width="160" height="52"/></div>
+  <ul class="nav-links">
+    <li ><a href="#services" style="text-transform: capitalize;" data-uz="Xizmatlar" data-ru="Услуги">XIZMATLAR</a></li>
+    <li><a href="#how" data-uz="Jarayon" data-ru="Процесс">JARAYONLAR</a></li>
+    <li><a href="#why" data-uz="Afzalliklar" data-ru="Преимущества">AFZALLIKLAR</a></li>
+    <li><a href="#pricing" data-uz="Narxlar" data-ru="Цены">NARXLAR</a></li>
+    <li><a href="#testi" data-uz="Mijozlar" data-ru="Отзывы">MIJOZLAR</a></li>
+    <li><a href="#contact" data-uz="Aloqa" data-ru="Контакты">ALOQA</a></li>
+  </ul>
+  <div class="nav-lang">
+    <button class="lb active" onclick="setLang('uz')" id="btn-uz">UZ</button>
+    <button class="lb" onclick="setLang('ru')" id="btn-ru">RU</button>
+  </div>
+  <a href="tel: 71 200 30 30" class="nav-cta" data-uz="📞" data-ru="📞 ">📞</a>
+  <div class="hamburger" onclick="tMob()" role="button" tabindex="0" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <!-- decorative rings -->
+  <div class="d-ring dr1"></div><div class="d-ring dr2"></div>
+  <div class="d-ring dr3"></div><div class="d-ring dr4"></div>
+  <div class="carpet-grid"></div>
+  <div class="dot-grid dg1"></div>
+
+  <!-- foam decoration left -->
+  <div class="foam-deco" style="bottom:80px;left:30px;" aria-hidden="true" id="foamLeft"></div>
+  <!-- foam decoration right-bottom -->
+  <div class="foam-deco" style="top:140px;right:8px;" aria-hidden="true" id="foamRight"></div>
+
+  <!-- animated water drops -->
+  <div id="drops" style="position:absolute;inset:0;pointer-events:none;z-index:1;" aria-hidden="true"></div>
+
+  <!-- LEFT -->
+  <div class="hero-left">
+    <div class="hero-badge">
+      <span class="bdot"></span>
+      <span data-uz="Toshkentda #1 gilam tozalash" data-ru="#1 Чистка ковров в Ташкенте">Toshkentda #1 gilam tozalash</span>
+    </div>
+    <h1 class="hero-title">
+      <span data-uz="Gilaming" data-ru="Ваш ковёр">Gilaming</span>
+      <span class="hl"> <span data-uz="tozaligi" data-ru="чистота">tozaligi</span></span> —<br>
+      <span class="hl" data-uz="bizning mas'uliyat" data-ru="наша ответственность">bizning mas'uliyat</span>
+    </h1>
+    <p class="hero-sub" data-uz="Zamonaviy bug' texnologiyasi va ekologik toza vositalar bilan gilamingizni yangiday qilib qaytaramiz. Bepul olib ketish va yetkazib berish!" data-ru="Возвращаем вашим коврам первозданную чистоту с помощью современных паровых технологий. Бесплатный вывоз и доставка!">
+      Zamonaviy bug' texnologiyasi va ekologik toza vositalar bilan gilamingizni yangiday qilib qaytaramiz. Bepul olib ketish va yetkazib berish!
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-p" data-uz="🧹 Buyurtma berish" data-ru="🧹 Оставить заявку">🧹 Buyurtma berish</a>
+      <a href="tel: 71 200 30 30" class="btn-o">📞 71 200 30 30</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <span class="hs-num" data-count="5000">0</span>
+        <span class="hs-lbl" data-uz="Yuvilgan gilam" data-ru="Постиранных ковров">Yuvilgan gilam</span>
+      </div>
+      <div>
+        <span class="hs-num" data-count="3">0</span>
+        <span class="hs-lbl" data-uz="Yillik tajriba" data-ru="Лет опыта">Yillik tajriba</span>
+      </div>
+      <div>
+        <span class="hs-num" data-count="99">0</span>
+        <span class="hs-lbl" data-uz="% Mamnun mijoz" data-ru="% Довольных">% Mamnun mijoz</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: VIDEO -->
+  <div class="hero-right" aria-hidden="true">
+    
+   
+
+    <!-- floating tags -->
+    <div class="ftag ft1">✅ <span data-uz="Kafolatlangan" data-ru="Гарантировано">Kafolatlangan</span></div>
+    <div class="ftag ft2">🌿 <span data-uz="Ekologik toza" data-ru="Экологично">Ekologik toza</span></div>
+    <div class="ftag ft3">⚡ <span data-uz="24 soat ichida" data-ru="За 24 часа">24 soat ichida</span></div>
+
+    <!-- top badge -->
+    <div class="vbadge vb-top">
+      <span>⭐</span><span>4.9 <span data-uz="Reyting" data-ru="Рейтинг">Reyting</span></span>
+    </div>
+
+    <div class="vid-wrap" id="vidWrap">
+      <!-- Put your video file as video.mp4 next to index.html -->
+      <video id="heroVid" autoplay muted loop playsinline>
+        <source src="" type="video/mp4"/>
+      </video>
+      <div class="vid-ph" id="vidPH">
+        <div class="play-btn" onclick="document.getElementById('heroVid').play()">▶</div>
+        <span class="vid-lbl" data-uz="GILAM YUVISH JARAYONI" data-ru="ПРОЦЕСС ЧИСТКИ КОВРОВ">GILAM YUVISH JARAYONI</span>
+      </div>
+    </div>
+
+    <!-- bottom badge -->
+    <div class="vbadge vb-bot">
+      <span style="font-size:1.5rem;">🚚</span>
+      <div>
+        <div class="vbn" data-uz="Bepul" data-ru="Бесплатно">Bepul</div>
+        <div class="vbt" data-uz="Olib ketish & yetkazish" data-ru="Вывоз и доставка">Olib ketish & yetkazish</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services" class="sp">
+  <div class="container">
+    <p class="s-tag reveal" data-uz="✦ Xizmatlarimiz" data-ru="✦ Наши услуги">✦ Xizmatlarimiz</p>
+    <h2 class="s-ttl reveal d1" data-uz="Har qanday gilam uchun <span>mukammal yechim</span>" data-ru="Идеальное решение для <span>любого ковра</span>">Har qanday gilam uchun <span>mukammal yechim</span></h2>
+    <p class="s-sub reveal d2" data-uz="Uy gilamlaridan tortib ofis va mehmonxonalargacha — barchasini professional darajada tozalaymiz." data-ru="От домашних ковров до офисных и гостиничных — чистим всё на профессиональном уровне.">Uy gilamlaridan tortib ofis va mehmonxonalargacha — barchasini professional darajada tozalaymiz.</p>
+    <div class="svc-grid">
+      <article class="svc reveal d1">
+        <div class="svc-ico"><img src="./images/download.jfif" style="width: 70%;height: 80%;" alt=""></div>
+        <h3 class="svc-name" data-uz="Uy gilamlari" data-ru="Домашние ковры">Uy gilamlari</h3>
+        <p class="svc-desc" data-uz="Har qanday o'lcham va material — sun'iy, jun, ipak. Bug' va kimyoviy usullar bilan chuqur tozalash." data-ru="Любой размер и материал — синтетика, шерсть, шёлк. Глубокая чистка паром и химией.">Har qanday o'lcham va material — sun'iy, jun, ipak.</p>
+        <div class="svc-price">7 000 so'm/m²</div></article>
+      
+      <article class="svc reveal d2">
+        <div class="svc-ico"> <img src="./images/office.jpg" style="width: 70%;height: 80%;" alt=""> </div>
+        <h3 class="svc-name" data-uz="Ofis gilamlari" data-ru="Офисные ковры">Ofis gilamlari</h3>
+        <p class="svc-desc" data-uz="Korporativ shartnoma asosida muntazam tozalash. Ishdan tashqari vaqtda amalga oshiriladi." data-ru="Регулярная чистка по корпоративному договору в нерабочее время.">Korporativ shartnoma asosida muntazam tozalash.</p><div class="svc-price">5 000 so'm/m²</div></article>
+      <article class="svc reveal d3"><div class="svc-ico"><img src="./images/mebel.jfif" style="width: 40%;height: 80%;" alt=""></div>
+        <h3 class="svc-name" data-uz="Divon & Mebel" data-ru="Диваны и мебель">Divon & Mebel</h3><p class="svc-desc" data-uz="Divon, kreslo, o'rindiq va boshqa mebel qoplamalarini professional tozalash." data-ru="Профессиональная чистка диванов, кресел и другой мягкой мебели.">Divon, kreslo va boshqa mebel qoplamalarini tozalash.</p><div class="svc-price">50 000 so'm/dona</div></article>
+      <article class="svc reveal d1"><div class="svc-ico"><img src="./images/noyob.jfif" style="width: 50%;height: 80%;" alt=""></div>
+        <h3 class="svc-name" data-uz="Ipak & Qimmatbaho" data-ru="Шёлк и ценные ковры">Ipak & Qimmatbaho</h3><p class="svc-desc" data-uz="Noyob va qimmatbaho gilamlar uchun maxsus namlangan quruq tozalash usuli." data-ru="Специальная технология сухой влажной чистки для уникальных ковров.">Noyob gilamlar uchun maxsus quruq tozalash.</p><div class="svc-price">15 000 so'm/m²</div></article>
+      <article class="svc reveal d2"><div class="svc-ico"><img src="./images/restta.jfif" style="width: 50%;height: 80%;" alt=""></div>
+        <h3 class="svc-name" data-uz="Mehmonxona & Restoran" data-ru="Отели и рестораны">Mehmonxona & Restoran</h3><p class="svc-desc" data-uz="B2B shartnomalar. Katta hajmdagi buyurtmalar uchun maxsus narxlar va doimiy xizmat." data-ru="B2B-договоры. Специальные цены для крупных и регулярных заказов.">B2B shartnomalar. Katta hajmdagi buyurtmalar.</p><div class="svc-price" data-uz="Kelishiladi" data-ru="По договорённости">Kelishiladi</div></article>
+      <article class="svc reveal d3"><div class="svc-ico"><img src="./images/car.jfif" style="width: 50%;height: 80%;" alt=""></div>
+        <h3 class="svc-name" data-uz="Avtomobil salon" data-ru="Автомобильный салон">Avtomobil salon</h3><p class="svc-desc" data-uz="Avtomobil salon gilami va o'rindiqlarini chuqur dezinfeksiya va tozalash." data-ru="Глубокая дезинфекция и чистка автомобильных ковриков и сидений.">Salon gilami va o'rindiqlarini dezinfeksiya.</p><div class="svc-price">80 000 so'm/salon</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section id="how" class="sp" style="background:var(--ivory);">
+  <div class="container">
+    <div class="how-wrap">
+      <div>
+        <p class="s-tag reveal" data-uz="✦ Jarayon" data-ru="✦ Процесс">✦ Jarayon</p>
+        <h2 class="s-ttl reveal d1" data-uz="Qanday <span>ishlaydi?</span>" data-ru="Как это <span>работает?</span>">Qanday <span>ishlaydi?</span></h2>
+        <p class="s-sub reveal d2" data-uz="Siz buyurtma berasiz — qolganini biz qilamiz!" data-ru="Вы оставляете заявку — остальное делаем мы!">Siz buyurtma berasiz — qolganini biz qilamiz!</p>
+        <div class="steps" style="margin-top:32px;">
+          <div class="step reveal d1"><div class="step-n">1</div><div class="step-body"><h4 data-uz="Buyurtma bering" data-ru="Оставьте заявку">Buyurtma bering</h4><p data-uz="Telefon yoki sayt orqali buyurtma qoldiring. 5 daqiqa ichida bog'lanamiz." data-ru="Звоните или пишите на сайте. Ответим в течение 5 минут.">Telefon yoki sayt orqali buyurtma qoldiring.</p></div></div>
+          <div class="step reveal d2"><div class="step-n">2</div><div class="step-body"><h4 data-uz="Bepul olib ketamiz" data-ru="Бесплатно заберём">Bepul olib ketamiz</h4><p data-uz="Belgilangan vaqtda gilamingizni uydan olib ketamiz. Qo'shimcha to'lovsiz!" data-ru="Заберём ковёр из дома в удобное время. Бесплатно!">Belgilangan vaqtda gilamingizni uydan olib ketamiz.</p></div></div>
+          <div class="step reveal d3"><div class="step-n">3</div><div class="step-body"><h4 data-uz="Professional tozalash" data-ru="Профессиональная чистка">Professional tozalash</h4><p data-uz="Zamonaviy uskunalar va sertifikatlangan vositalar bilan chuqur tozalash." data-ru="Глубокая чистка с использованием современного оборудования.">Zamonaviy uskunalar bilan chuqur tozalash.</p></div></div>
+          <div class="step reveal d4"><div class="step-n">4</div><div class="step-body"><h4 data-uz="Yetkazib beramiz" data-ru="Доставим обратно">Yetkazib beramiz</h4><p data-uz="24 soat ichida tozalangan va quritilgan gilamingizni eshigingizga olib kelamiz." data-ru="Через 24 часа доставим чистый ковёр прямо к двери.">24 soat ichida tozalangan gilamingizni olib kelamiz.</p></div></div>
+        </div>
+      </div>
+      <div class="how-vis reveal">
+        <div class="htag ht1" data-uz="✨ Yangiday tozalik" data-ru="✨ Как новый">✨ Yangiday tozalik</div>
+        <div class="htag ht2" data-uz="🛡️ 100% Kafolat" data-ru="🛡️ Гарантия 100%">🛡️ 100% Kafolat</div>
+        <div class="how-card" id="howCard">
+          <div class="how-big">24h</div>
+          <p class="how-lbl" data-uz="Eng tez muddatda tayyor" data-ru="Готово в кратчайшие сроки">Eng tez muddatda tayyor</p>
+          <div class="hbar-row"><span data-uz="Dog' ketdi" data-ru="Пятна удалены">Dog' ketdi</span><span>96%</span></div>
+          <div class="hbar"><div class="hbar-f" style="width:96%"></div></div>
+          <div class="hbar-row"><span data-uz="Hid yo'q" data-ru="Без запаха">Hid yo'q</span><span>99%</span></div>
+          <div class="hbar"><div class="hbar-f" style="width:99%"></div></div>
+          <div class="hbar-row"><span data-uz="Rang saqlandi" data-ru="Цвет сохранён">Rang saqlandi</span><span>100%</span></div>
+          <div class="hbar"><div class="hbar-f" style="width:100%"></div></div>
+          <div class="how-mini-grid">
+            <div class="how-mini"><div class="num">1200+</div><div class="lbl" data-uz="Baxtli mijoz" data-ru="Клиентов">Baxtli mijoz</div></div>
+            <div class="how-mini"><div class="num">4.9★</div><div class="lbl" data-uz="Reyting" data-ru="Рейтинг">Reyting</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section id="stats" aria-label="Statistika">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-item reveal"><span class="si-num" data-count="5000">0</span><span class="si-lbl" data-uz="YUVILGAN GILAM" data-ru="ПОСТИРАННЫХ КОВРОВ">YUVILGAN GILAM</span></div>
+      <div class="stat-item reveal d1"><span class="si-num" data-count="1200">0</span><span class="si-lbl" data-uz="DOIMIY MIJOZ" data-ru="ПОСТОЯННЫХ КЛИЕНТОВ">DOIMIY MIJOZ</span></div>
+      <div class="stat-item reveal d2"><span class="si-num" data-count="3">0</span><span class="si-lbl" data-uz="YIL TAJRIBA" data-ru="ЛЕТ ОПЫТА">YIL TAJRIBA</span></div>
+      <div class="stat-item reveal d3"><span class="si-num" data-count="98">0</span><span class="si-lbl" data-uz="% MAMNUNLIK" data-ru="% ДОВОЛЬНЫХ">% MAMNUNLIK</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY ═══ -->
+<section id="why" class="sp" style="background:var(--white);">
+  <div class="container">
+    <div class="center">
+      <p class="s-tag reveal" data-uz="✦ Nima uchun biz?" data-ru="✦ Почему мы?">✦ Nima uchun biz?</p>
+      <h2 class="s-ttl reveal d1" data-uz="Bizni <span>farqli</span> qiladigan narsa" data-ru="Что нас <span>отличает</span>">Bizni <span>farqli</span> qiladigan narsa</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal d1"><span class="why-ico">⚡</span><h4 data-uz="24 soat ichida tayyor" data-ru="Готово за 24 часа">24 soat ichida tayyor</h4><p data-uz="Shoshilinch buyurtmalar ham 24 soat ichida bajariladi. Sifatda hech qanday murosasiz!" data-ru="Срочные заказы выполняются за 24 часа. Без компромиссов по качеству!">Shoshilinch buyurtmalar ham 24 soat ichida bajariladi.</p></div>
+      <div class="why-card reveal d2"><span class="why-ico">🫧</span><h4 data-uz="Ko'pikli chuqur tozalash" data-ru="Глубокая пенная чистка">Ko'pikli chuqur tozalash</h4><p data-uz="Maxsus ko'piklovchi vositalar bilan gilamning har bir tolasini chuqur tozalaymiz." data-ru="С помощью специальных пенящихся средств очищаем каждое волокно ковра.">Maxsus ko'piklovchi vositalar bilan har bir tolani tozalaymiz.</p></div>
+      <div class="why-card reveal d3"><span class="why-ico">🌿</span><h4 data-uz="Ekologik toza vositalar" data-ru="Экологически чистые средства">Ekologik toza vositalar</h4><p data-uz="Bolalar va hayvonlar uchun xavfsiz, sertifikatlangan Yevropa tozalovchilaridan foydalanamiz." data-ru="Используем сертифицированные европейские средства, безопасные для детей и животных.">Bolalar va hayvonlar uchun xavfsiz vositalar.</p></div>
+      <div class="why-card reveal d1"><span class="why-ico">🏆</span><h4 data-uz="100% Kafolat" data-ru="Гарантия 100%">100% Kafolat</h4><p data-uz="Ish sifatidan norozilik bo'lsa, gilamingizni qayta bepul tozalaymiz yoki pulni qaytaramiz." data-ru="Не довольны — перечистим бесплатно или вернём деньги.">Norozilik bo'lsa pulni qaytaramiz.</p></div>
+      <div class="why-card reveal d2"><span class="why-ico">🚚</span><h4 data-uz="Bepul olib ketish & yetkazish" data-ru="Бесплатный вывоз и доставка">Bepul olib ketish</h4><p data-uz="Toshkent bo'ylab bepul olib ketish va yetkazib berish. Yashirin to'lovlar yo'q." data-ru="Бесплатный вывоз и доставка по Ташкенту. Никаких скрытых платежей.">Toshkent bo'ylab bepul olib ketish va yetkazish.</p></div>
+      <div class="why-card reveal d3"><span class="why-ico">📞</span><h4 data-uz="7/24 Qo'llab-quvvatlash" data-ru="Поддержка 7/24">7/24 Qo'llab-quvvatlash</h4><p data-uz="Haftaning 7 kuni buyurtma qabul qilamiz va savollaringizga javob beramiz." data-ru="Принимаем заказы и отвечаем на вопросы 7 дней в неделю.">Haftaning 7 kuni buyurtma qabul qilamiz.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<!-- ═══ PRICING ═══ -->
+<section id="pricing" class="sp" style="background:var(--ivory);">
+  <div class="container">
+    <div class="center">
+      <p class="s-tag reveal" data-uz="✦ Narxlar" data-ru="✦ Цены">✦ Narxlar</p>
+      <h2 class="s-ttl reveal d1" data-uz="Shaffof va <span>qulay narxlar</span>" data-ru="Прозрачные и <span>доступные цены</span>">Shaffof va <span>qulay narxlar</span></h2>
+      <p class="s-sub reveal d2" data-uz="Yashirin to'lovlar yo'q. Narxlar m² hisobida." data-ru="Никаких скрытых платежей. Цены за м².">Yashirin to'lovlar yo'q. Narxlar m² hisobida.</p>
+    </div>
+    <div class="price-grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
+
+      <!-- GOLD -->
+      <div class="pc feat reveal d1">
+        <span class="feat-badge">EXPRESS</span>
+        <div style="font-size:2.2rem;margin-bottom:10px;">🥇</div>
+        <p class="pname">GOLD TARIF</p>
+        <div class="pprice">55 000 <span>so'm/m²</span></div>
+        <p class="pdesc">24 soat express yuvish</p>
+        <ul class="pfeats">
+          <li class="pfeat"><span class="chk">⏱️</span><span>1 kunda tayyor</span></li>
+          <li class="pfeat"><span class="chk">🚚</span><span>Olib ketish va yetkazish</span></li>
+          <li class="pfeat"><span class="chk">🛡️</span><span>Kafolat: 45 kun</span></li>
+        </ul>
+        <a href="#contact" class="btn-p" style="display:block;text-align:center;border:none;cursor:pointer;">Buyurtma</a>
+      </div>
+
+      <!-- SILVER -->
+      <div class="pc reveal d2">
+        <div style="font-size:2.2rem;margin-bottom:10px;">🥈</div>
+        <p class="pname">SILVER TARIF</p>
+        <div class="pprice">27 000 <span>so'm/m²</span></div>
+        <p class="pdesc">Tezkor yuvish</p>
+        <ul class="pfeats">
+          <li class="pfeat"><span class="chk">⏱️</span><span>2–3 kunda tayyor</span></li>
+          <li class="pfeat"><span class="chk">🚚</span><span>Olib ketish va yetkazish</span></li>
+          <li class="pfeat"><span class="chk">🛡️</span><span>Kafolat: 30 kun</span></li>
+        </ul>
+        <a href="#contact" class="btn-o" style="display:block;text-align:center;">Buyurtma</a>
+      </div>
+
+      <!-- STANDART -->
+      <div class="pc reveal d3">
+        <div style="font-size:2.2rem;margin-bottom:10px;">🥉</div>
+        <p class="pname">STANDART TARIF</p>
+        <div class="pprice">18 500 <span>so'm/m²</span></div>
+        <p class="pdesc">Standart yuvish</p>
+        <ul class="pfeats">
+          <li class="pfeat"><span class="chk">⏱️</span><span>3–5 kunda tayyor</span></li>
+          <li class="pfeat"><span class="chk">🚚</span><span>Olib ketish va yetkazish</span></li>
+        </ul>
+        <a href="#contact" class="btn-o" style="display:block;text-align:center;">Buyurtma</a>
+      </div>
+
+      <!-- ELGA -->
+      <div class="pc reveal d4">
+        <div style="font-size:2.2rem;margin-bottom:10px;">🏷️</div>
+        <p class="pname">ELGA XIZMAT</p>
+        <div class="pprice">14 500 <span>so'm/m²</span></div>
+        <p class="pdesc">Arzon narxda sifatli yuvish</p>
+        <ul class="pfeats">
+          <li class="pfeat"><span class="chk">⏱️</span><span>5–9 kunda tayyor</span></li>
+          <li class="pfeat"><span class="chk">🚚</span><span>Olib ketish va yetkazish</span></li>
+        </ul>
+        <a href="#contact" class="btn-o" style="display:block;text-align:center;">Buyurtma</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testi" class="sp" style="background:var(--white);overflow:hidden;">
+  <div class="container">
+    <div class="center">
+      <p class="s-tag reveal" data-uz="✦ Mijozlarimiz" data-ru="✦ Наши клиенты">✦ Mijozlarimiz</p>
+      <h2 class="s-ttl reveal d1" data-uz="Ular <span>ishonadi</span>" data-ru="Они <span>доверяют</span>">Ular <span>ishonadi</span></h2>
+    </div>
+  </div>
+  <div class="ttrack" id="ttrack" aria-hidden="true"></div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" class="sp" style="background:var(--ivory2);">
+  <div class="container">
+    <p class="s-tag reveal" data-uz="✦ Aloqa" data-ru="✦ Контакты">✦ Aloqa</p>
+    <h2 class="s-ttl reveal d1" data-uz="Buyurtma <span>bering</span>" data-ru="Оставить <span>заявку</span>">Buyurtma <span>bering</span></h2>
+    <div class="cnt-grid">
+      <div class="reveal">
+        <p class="s-sub" style="margin-bottom:32px;" data-uz="Hoziroq buyurtma bering va birinchi buyurtmada <strong style='color:var(--blue)'>10% chegirma</strong> oling!" data-ru="Оставьте заявку сейчас и получите <strong style='color:var(--blue)'>скидку 10%</strong> на первый заказ!">Hoziroq buyurtma bering va birinchi buyurtmada <strong style="color:var(--blue)">10% chegirma</strong> oling!</p>
+        <div class="cdet"><div class="cico">📞</div><div><strong data-uz="Telefon" data-ru="Телефон">Telefon</strong><br><a href="tel:71 200 30 30" style="color:var(--blue)"> 71 200 30 30</a></div></div>
+        <div class="cdet"><div class="cico">✈️</div><div><strong>Telegram</strong><br><a href="https://t.me/gilamyu" target="_blank" rel="noopener" style="color:var(--blue)">@gilamyu</a></div></div>
+        <div class="cdet"><div class="cico">📍</div><div><strong data-uz="Manzil" data-ru="Адрес">Manzil</strong><br><span data-uz="Toshkent, Chilonzor tumani" data-ru="Ташкент, Чиланзарский район">Toshkent, Chilonzor tumani</span></div></div>
+        <div class="cdet"><div class="cico">⏰</div><div><strong data-uz="Ish vaqti" data-ru="Режим работы">Ish vaqti</strong><br><span data-uz="24 / 7" data-ru="24 / 7">24 / 7</span></div></div>
+        <!-- foam deco -->
+        <div style="margin-top:28px;padding:20px;background:rgba(0,174,239,.05);border-radius:14px;border:1.5px dashed rgba(0,174,239,.18);">
+          <div style="font-size:1.8rem;margin-bottom:6px;">🫧🧼💧</div>
+          <p style="font-size:.8rem;color:var(--text-mid);font-weight:500;line-height:1.6;" data-uz="Ekologik toza ko'piklovchi vositalar bilan gilamingizni yangiday qilamiz!" data-ru="Сделаем ваш ковёр как новый с помощью экологически чистых пенящихся средств!">Ekologik toza ko'piklovchi vositalar bilan gilamingizni yangiday qilamiz!</p>
+        </div>
+      </div>
+      <div class="cform reveal d2">
+        <form id="orderForm" novalidate>
+          <div class="frow">
+            <div class="fg"><label data-uz="Ismingiz *" data-ru="Имя *">Ismingiz *</label><input type="text" id="fname" name="name" placeholder="Ism Familiya" required autocomplete="name"/></div>
+            <div class="fg"><label data-uz="Telefon *" data-ru="Телефон *">Telefon *</label><input type="tel" id="fphone" name="phone" placeholder=" 71 200 30 30" required autocomplete="tel"/></div>
+          </div>
+          <div class="fg">
+            <label data-uz="Xizmat turi" data-ru="Тип услуги">Xizmat turi</label>
+            <select id="fservice" name="service">
+              <option value="" data-uz="Tanlang..." data-ru="Выберите...">Tanlang...</option>
+              <option value="home" data-uz="Uy gilami" data-ru="Домашний ковёр">Uy gilami</option>
+              <option value="office" data-uz="Ofis gilami" data-ru="Офисный ковёр">Ofis gilami</option>
+              <option value="sofa" data-uz="Divon/Mebel" data-ru="Диван/Мебель">Divon/Mebel</option>
+              <option value="silk" data-uz="Ipak gilam" data-ru="Шёлковый ковёр">Ipak gilam</option>
+              <option value="car" data-uz="Avtomobil salon" data-ru="Автосалон">Avtomobil salon</option>
+              <option value="corp" data-uz="Korporativ" data-ru="Корпоративный">Korporativ</option>
+            </select>
+          </div>
+          <div class="fg"><label data-uz="Gilam o'lchami (m²)" data-ru="Размер ковра (м²)">Gilam o'lchami</label><input type="text" id="fsize" name="size" placeholder="3×4 = 12 m²"/></div>
+          <div class="fg"><label data-uz="Manzil" data-ru="Адрес">Manzil</label><input type="text" id="faddr" name="address" placeholder="Tuman, ko'cha, uy" autocomplete="street-address"/></div>
+          <div class="fg"><label data-uz="Qo'shimcha" data-ru="Дополнительно">Qo'shimcha</label><textarea id="fmsg" name="message" placeholder="Dog', qo'shimcha xizmat yoki boshqa..."></textarea></div>
+          <button type="submit" class="btn-p" id="fsubmit" style="width:100%;font-size:.88rem;" data-uz="🧹 Buyurtma Yuborish" data-ru="🧹 Отправить заявку">🧹 Buyurtma Yuborish</button>
+          <div id="fres" style="margin-top:11px;text-align:center;font-size:.84rem;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="f-logo"><img src="/33.png" alt="GILAMYU" width="140" height="45"/></div>
+        <p class="f-desc" data-uz="Toshkentdagi eng ishonchli professional gilam yuvish xizmati. Zamonaviy texnologiyalar, kafolatlangan sifat." data-ru="Самый надёжный сервис профессиональной чистки ковров в Ташкенте.">Toshkentdagi eng ishonchli professional gilam yuvish xizmati.</p>
+        <div class="socials">
+          <a href="#" class="soc" aria-label="Telegram">✈️</a>
+          <a href="#" class="soc" aria-label="Instagram">📸</a>
+          <a href="#" class="soc" aria-label="Facebook">👥</a>
+          <a href="#" class="soc" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h5 data-uz="Xizmatlar" data-ru="Услуги">Xizmatlar</h5>
+        <a href="#services" data-uz="Uy gilamlari" data-ru="Домашние ковры">Uy gilamlari</a>
+        <a href="#services" data-uz="Ofis gilamlari" data-ru="Офисные ковры">Ofis gilamlari</a>
+        <a href="#services" data-uz="Divon tozalash" data-ru="Чистка дивана">Divon tozalash</a>
+        <a href="#services" data-uz="Ipak gilamlar" data-ru="Шёлковые ковры">Ipak gilamlar</a>
+      </div>
+      <div class="fcol">
+        <h5 data-uz="Kompaniya" data-ru="Компания">Kompaniya</h5>
+        <a href="#why" data-uz="Biz haqimizda" data-ru="О нас">Biz haqimizda</a>
+        <a href="#how" data-uz="Jarayon" data-ru="Процесс">Jarayon</a>
+        <a href="#testi" data-uz="Mijozlar" data-ru="Отзывы">Mijozlar</a>
+        <a href="#pricing" data-uz="Narxlar" data-ru="Цены">Narxlar</a>
+      </div>
+      <div class="fcol">
+        <h5 data-uz="Aloqa" data-ru="Контакты">Aloqa</h5>
+        <a href="tel: 71 200 30 30"> 71 200 30 30 </a>
+        <a href="mailto:info@gilamyu.uz">info@gilamyu.uz</a>
+        <a href="https://t.me/gilamyu" target="_blank" rel="noopener">@gilamyu</a>
+        <a href="#" data-uz="Toshkent, Chilonzor" data-ru="Ташкент, Чиланзар">Toshkent, Chilonzor</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2025 GILAMYU.</span>
+      <span data-uz="Barcha huquqlar himoyalangan." data-ru="Все права защищены.">Barcha huquqlar himoyalangan.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel: 71 200 30 30" class="fcall" aria-label="Qo'ng'iroq">📞</a>
+
+<script>
+/* ── CURSOR ── */
+const cur=document.getElementById('cur'),curR=document.getElementById('cur-r');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+(function ac(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;curR.style.left=rx+'px';curR.style.top=ry+'px';requestAnimationFrame(ac);})();
+document.querySelectorAll('a,button,.svc,.pc,.tcard,.why-card,.step').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='16px';cur.style.height='16px';curR.style.width='50px';curR.style.height='50px';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';curR.style.width='34px';curR.style.height='34px';});
+});
+
+/* ── BUBBLES + FOAM CANVAS ── */
+const bC=document.getElementById('bc'),bX=bC.getContext('2d');
+let BW,BH,bubbles=[];
+function rBC(){BW=bC.width=innerWidth;BH=bC.height=innerHeight;}
+rBC();addEventListener('resize',rBC);
+function mkB(){return{x:Math.random()*BW,y:BH+Math.random()*150,r:Math.random()*16+5,vy:-(Math.random()*.55+.25),vx:(Math.random()-.5)*.28,a:Math.random()*.16+.04,w:Math.random()*Math.PI*2,ws:Math.random()*.018+.004,h:196+Math.random()*18};}
+for(let i=0;i<60;i++){const b=mkB();b.y=Math.random()*BH;bubbles.push(b);}
+function drawB(){
+  bX.clearRect(0,0,BW,BH);
+  bubbles.forEach(b=>{
+    b.y+=b.vy;b.x+=b.vx+Math.sin(b.w)*.38;b.w+=b.ws;
+    if(b.y+b.r<0)Object.assign(b,mkB());
+    // bubble body
+    bX.beginPath();bX.arc(b.x,b.y,b.r,0,Math.PI*2);
+    const g=bX.createRadialGradient(b.x-b.r*.28,b.y-b.r*.28,b.r*.08,b.x,b.y,b.r);
+    g.addColorStop(0,`hsla(${b.h},88%,82%,${b.a*2.2})`);
+    g.addColorStop(.65,`hsla(${b.h},82%,66%,${b.a})`);
+    g.addColorStop(1,`hsla(${b.h},70%,54%,${b.a*.25})`);
+    bX.fillStyle=g;bX.fill();
+    // inner shine
+    bX.beginPath();bX.arc(b.x-b.r*.28,b.y-b.r*.28,b.r*.22,0,Math.PI*2);
+    bX.fillStyle=`rgba(255,255,255,${b.a*2.8})`;bX.fill();
+    // outline
+    bX.beginPath();bX.arc(b.x,b.y,b.r,0,Math.PI*2);
+    bX.strokeStyle=`hsla(${b.h},82%,72%,${b.a*1.6})`;bX.lineWidth=.8;bX.stroke();
+  });
+  requestAnimationFrame(drawB);
+}
+drawB();
+
+/* ── FOAM DECO ── */
+function makeFoam(containerId,count){
+  const c=document.getElementById(containerId);
+  if(!c)return;
+  const sizes=[10,14,18,10,22,12,16,10,20,14,12,18];
+  const delays=[0,.5,1,1.5,2,2.5,0,.8,1.6,2.4,.3,1.2];
+  const durs=[3,4,3.5,4.5,3,5,3.8,4.2,3.2,5.5,4.8,3.6];
+  for(let i=0;i<count;i++){
+    const d=document.createElement('div');
+    const s=sizes[i%sizes.length];
+    d.style.cssText=`width:${s}px;height:${s}px;border-radius:50%;background:rgba(0,174,239,${.06+Math.random()*.1});border:1px solid rgba(0,174,239,${.15+Math.random()*.15});animation:foamFloat ${durs[i%durs.length]}s ${delays[i%delays.length]}s ease-in-out infinite;flex-shrink:0;`;
+    c.appendChild(d);
+  }
+}
+makeFoam('foamLeft',12);makeFoam('foamRight',10);
+
+/* ── WATER DROPS ── */
+const drC=document.getElementById('drops');
+const dropKF=document.createElement('style');
+dropKF.textContent='@keyframes dw{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-10px) scale(1.05);}}';
+document.head.appendChild(dropKF);
+for(let i=0;i<14;i++){
+  const d=document.createElement('div');
+  const s=7+Math.random()*10,l=42+Math.random()*52,t=Math.random()*78;
+  d.style.cssText=`position:absolute;left:${l}%;top:${t}%;width:${s}px;height:${s*1.4}px;background:rgba(0,174,239,${.06+Math.random()*.1});border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:dw ${2+Math.random()*3}s ${Math.random()*2}s ease-in-out infinite;`;
+  drC.appendChild(d);
+}
+
+/* ── NAVBAR SCROLL ── */
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>50));
+
+/* ── MOBILE NAV ── */
+function tMob(){document.getElementById('mobNav').classList.toggle('open');}
+function cMob(){document.getElementById('mobNav').classList.remove('open');}
+
+/* ── SCROLL REVEAL ── */
+const revEls=document.querySelectorAll('.reveal');
+const rObs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:.1});
+revEls.forEach(el=>rObs.observe(el));
+
+/* ── COUNTER ── */
+function aC(el,t,d=1800){
+  let s=null;
+  (function step(ts){
+    if(!s)s=ts;
+    const p=Math.min((ts-s)/d,1);
+    el.textContent=Math.floor(p*t).toLocaleString();
+    if(p<1)requestAnimationFrame(step);else el.textContent=t.toLocaleString();
+  })(0);
+  requestAnimationFrame(ts=>{
+    s=null;
+    (function step(ts2){if(!s)s=ts2;const p=Math.min((ts2-s)/d,1);el.textContent=Math.floor(p*t).toLocaleString();if(p<1)requestAnimationFrame(step);else el.textContent=t.toLocaleString();})(ts);
+  });
+}
+const cObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){
+    const t=parseInt(e.target.dataset.count);
+    let s=null,d=1800;
+    (function step(ts){if(!s)s=ts;const p=Math.min((ts-s)/d,1);e.target.textContent=Math.floor(p*t).toLocaleString();if(p<1)requestAnimationFrame(step);else e.target.textContent=t.toLocaleString();})(performance.now());
+    cObs.unobserve(e.target);
+  }});
+},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cObs.observe(el));
+
+/* ── 3D CARD TILT ── */
+const hV=document.querySelector('.how-vis'),hC=document.getElementById('howCard');
+if(hV&&hC){
+  hV.addEventListener('mousemove',e=>{
+    const r=hV.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    hC.style.transform=`perspective(900px) rotateY(${x*18}deg) rotateX(${-y*12}deg)`;
+  });
+  hV.addEventListener('mouseleave',()=>{hC.style.transform='perspective(900px) rotateY(-6deg) rotateX(3deg)';});
+}
+
+/* ── SERVICE CARD GLOW ── */
+document.querySelectorAll('.svc').forEach(c=>{
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.background=`radial-gradient(circle at ${e.clientX-r.left}px ${e.clientY-r.top}px,rgba(0,174,239,.07),var(--ivory3) 70%)`;});
+  c.addEventListener('mouseleave',()=>{c.style.background='';});
+});
+
+/* ── VIDEO PLACEHOLDER ── */
+const hV2=document.getElementById('heroVid'),vPH=document.getElementById('vidPH');
+if(hV2){
+  hV2.addEventListener('canplay',()=>{if(vPH)vPH.style.display='none';});
+  setTimeout(()=>{if(hV2.readyState===0&&vPH)vPH.style.display='flex';},1500);
+}
+
+/* ── TESTIMONIALS ── */
+const tData=[
+  {uz:{text:"Ajoyib xizmat! Bolam to'kib yuborgan dog' 3 yildan beri turgan edi, GILAMYU bir kunda olib tashladi!",name:"Nodira Xasanova",loc:"Chilonzor, Toshkent"},ru:{text:"Отличный сервис! Пятно от ребёнка держалось 3 года — GILAMYU убрал за один день!",name:"Нодира Хасанова",loc:"Чиланзар, Ташкент"},e:"👩"},
+  {uz:{text:"Korporativ shartnoma tuzdik. Har oyda ofis gilamlarimizni olib ketib qaytarishadi. A'lo!",name:"Behruz Toshmatov",loc:"Yunusobod, Toshkent"},ru:{text:"Заключили корпоративный договор. Ежемесячно забирают и возвращают офисные ковры!",name:"Бехруз Тошматов",loc:"Юнусабад, Ташкент"},e:"👨"},
+  {uz:{text:"Ipak gilamimni yuvishdan qo'rqardim. Lekin GILAMYU maxsus texnologiya bilan juda ehtiyotkorlik bilan tozaladi.",name:"Malika Ergasheva",loc:"Mirzo-Ulug'bek"},ru:{text:"Боялась чистить шёлковый ковёр. Но GILAMYU обработал его очень аккуратно!",name:"Малика Эргашева",loc:"Мирзо-Улугбек"},e:"🧕"},
+  {uz:{text:"Qo'ng'iroq qildim, 2 soatdan keyin olib ketishdi. Ertasi kuni yangiday qaytib keldi!",name:"Jasur Mirzayev",loc:"Sergeli, Toshkent"},ru:{text:"Позвонил — через 2 часа забрали. На следующий день вернули как новый!",name:"Джасур Мирзаев",loc:"Сергели, Ташкент"},e:"👱"},
+  {uz:{text:"Narxi boshqalarga qaraganda arzon, lekin sifat eng yuqori. Do'stlarimga ham tavsiya qildim.",name:"Dilnoza Rahimova",loc:"Bektemir, Toshkent"},ru:{text:"Цена ниже, чем у конкурентов, но качество наивысшее. Рекомендовала всем!",name:"Дилноза Рахимова",loc:"Бектемир, Ташкент"},e:"👩‍🦱"},
+  {uz:{text:"Restoranimiz uchun doimiy xizmat. Har hafta professional tozalash. Mehmonlarimiz ham ta'kidlashadi!",name:"Ortiq Sobirov",loc:"Shayxontohur, Toshkent"},ru:{text:"Постоянное обслуживание ресторана. Еженедельная чистка. Гости замечают!",name:"Ортик Собиров",loc:"Шайхантахур, Ташкент"},e:"🧔"},
+];
+let lang='uz';
+function buildT(){
+  const tr=document.getElementById('ttrack');tr.innerHTML='';
+  [...tData,...tData].forEach(t=>{
+    const d=t[lang],c=document.createElement('div');
+    c.className='tcard';
+    c.innerHTML=`<div class="tstars">★★★★★</div><p class="ttext">"${d.text}"</p><div class="tauthor"><div class="tav">${t.e}</div><div><div class="tname">${d.name}</div><div class="tloc">${d.loc}</div></div></div>`;
+    tr.appendChild(c);
+  });
+}
+buildT();
+
+/* ── LANGUAGE ── */
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l==='uz'?'uz':'ru';
+  document.getElementById('btn-uz').classList.toggle('active',l==='uz');
+  document.getElementById('btn-ru').classList.toggle('active',l==='ru');
+  document.querySelectorAll('[data-uz]').forEach(el=>{
+    const v=el.getAttribute('data-'+l);
+    if(v!=null){
+      if(['INPUT','TEXTAREA'].includes(el.tagName))el.placeholder=v;
+      else if(el.tagName==='OPTION')el.textContent=v;
+      else el.innerHTML=v;
+    }
+  });
+  document.getElementById('page-title').textContent=l==='uz'
+    ?'GILAMYU — Professional Gilam Yuvish | Toshkent'
+    :'GILAMYU — Профессиональная Чистка Ковров | Ташкент';
+  buildT();
+}
+
+/* ── FORM ── */
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('fname').value.trim(),phone=document.getElementById('fphone').value.trim();
+  const res=document.getElementById('fres'),btn=document.getElementById('fsubmit');
+  if(!name||!phone){res.style.color='#E53E3E';res.textContent=lang==='uz'?'❗ Ism va telefon kiriting.':'❗ Введите имя и телефон.';return;}
+  btn.textContent=lang==='uz'?'⏳ Yuborilmoqda...':'⏳ Отправляем...';btn.disabled=true;
+  setTimeout(()=>{
+    res.style.color='var(--blue)';
+    res.textContent=lang==='uz'?'✅ Buyurtmangiz qabul qilindi! Tez orada bog\'lanamiz.':'✅ Заявка принята! Свяжемся с вами в ближайшее время.';
+    this.reset();btn.textContent=lang==='uz'?'🧹 Buyurtma Yuborish':'🧹 Отправить заявку';btn.disabled=false;
+  },1500);
+});
+
+/* ── SMOOTH SCROLL ── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
