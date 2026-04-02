@@ -1,7 +1,7 @@
-@font-face{font-family:'Gotham';src:url('fonts/gotham_medium.otf') format('opentype');font-weight:500;font-display:swap;}
-@font-face{font-family:'Gotham';src:url('fonts/gotham_ultra.otf') format('opentype');font-weight:900;font-display:swap;}
-@font-face{font-family:'GothamNarrow';src:url('fonts/gothamxnarrow_bold.otf') format('opentype');font-weight:700;font-display:swap;}
-@font-face{font-family:'GothamNarrow';src:url('fonts/gothamxnarrow_black.otf') format('opentype');font-weight:900;font-display:swap;}
+@font-face{font-family:'Gotham';src:url('./fonts/gotham_medium.otf') format('opentype');font-weight:500;font-display:swap;}
+@font-face{font-family:'Gotham';src:url('./fonts/gotham_ultra.otf') format('opentype');font-weight:900;font-display:swap;}
+@font-face{font-family:'GothamNarrow';src:url('./fonts/gothamxnarrow_bold.otf') format('opentype');font-weight:700;font-display:swap;}
+@font-face{font-family:'GothamNarrow';src:url('./fonts/gothamxnarrow_black.otf') format('opentype');font-weight:900;font-display:swap;}
 
 :root{
   --blue:#00AEEF; --blue-d:#0090CC; --blue-l:#33C5FF;
@@ -14,12 +14,12 @@
   --shadow:0 10px 40px rgba(0,174,239,.1);
   --radius:18px;
   --tr:.4s cubic-bezier(.23,1,.32,1);
-  --font:'Gotham','GothamNarrow',sans-serif;
+  --font:'Gotham',sans-serif;
 }
 
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{font-family:var(--font);background:var(--ivory);color:var(--text);overflow-x:hidden;cursor:none;}
+body{font-family: 'Gotham', sans-serif; background:var(--ivory);color:var(--text);overflow-x:hidden;cursor:none;}
 a{text-decoration:none;color:inherit;}
 img{max-width:100%;display:block;}
 ul{list-style:none;}
@@ -223,7 +223,7 @@ section{position:relative;z-index:2;}
 .container{max-width:1200px;margin:0 auto;padding:0 60px;}
 .sp{padding:96px 0;}
 .s-tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);margin-bottom:13px;}
-.s-ttl{font-size:clamp(1.8rem,3.5vw,2.7rem);font-weight:900;color:var(--text);line-height:1.1;margin-bottom:17px;}
+.s-ttl{font-size:clamp(1rem,3vw,2.7rem);font-weight:900;color:var(--text);margin-bottom:17px;}
 .s-ttl span{color:var(--blue);}
 .s-sub{font-size:.92rem;color:var(--text-mid);max-width:530px;line-height:1.8;font-weight:500;}
 .center{text-align:center;}
